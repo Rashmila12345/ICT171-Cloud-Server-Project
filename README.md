@@ -48,3 +48,50 @@ Video link will be added here.
 AWS Documentation
 Apache Documentation
 Ubuntu Documentation
+## AWS EC2 Server Setup
+
+### Step 1 - Create EC2 Instance
+
+1. Logged into AWS Management Console.
+2. Opened the EC2 Dashboard.
+3. Launched a new Ubuntu Linux instance.
+4. Selected a free-tier eligible instance type.
+5. Created and downloaded a key pair.
+6. Configured security groups:
+   - SSH (Port 22)
+   - HTTP (Port 80)
+7. Launched the instance successfully.
+
+### Step 2 - Connect to Server
+
+Connected to the server using SSH.
+
+```bash
+ssh -i mykey.pem ubuntu@3.27.17.251
+```
+
+### Step 3 - Install Apache Web Server
+
+```bash
+sudo apt update
+sudo apt install apache2 -y
+```
+
+### Step 4 - Start Apache Service
+
+```bash
+sudo systemctl start apache2
+sudo systemctl enable apache2
+```
+
+### Step 5 - Deploy Website
+
+The website files were uploaded to:
+
+```bash
+/var/www/html
+```
+
+The website became publicly accessible through:
+
+http://3.27.17.251
