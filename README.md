@@ -95,3 +95,23 @@ The website files were uploaded to:
 The website became publicly accessible through:
 
 http://3.27.17.251
+## Script Documentation
+
+### Server Status Script
+
+A Bash script called `server_status.sh` was created to assist with server administration tasks.
+
+The script performs the following functions:
+
+- Displays server uptime.
+- Displays disk usage.
+- Displays memory usage.
+- Displays the Apache web server status.
+
+This script helps administrators quickly monitor the health and performance of the server from the command line.
+
+Example execution:
+
+```bash
+bash server_status.sh
+```
