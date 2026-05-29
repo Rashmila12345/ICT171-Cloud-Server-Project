@@ -35,9 +35,9 @@ DNS Entry: To be added
 - Document the implementation process
 - Demonstrate server administration skills
 
-## Screenshots
-
-Screenshots will be added throughout the project.
+## Website Screenshot
+The screenshot below shows the successful deployment of the website hosted on the AWS EC2 cloud server.
+![Website Screenshot](Screenshot%20(167).png)
 
 ## Video Explainer
 
