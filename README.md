@@ -41,7 +41,7 @@ The screenshot below shows the successful deployment of the website hosted on th
 
 ## Video Explainer
 
-Video link will be added here.
+https://youtu.be/DbNR6IHSKIw 
 
 ## References
 
