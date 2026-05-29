@@ -1,1 +1,50 @@
 # ICT171-Cloud-Server-Project
+## Student Information
+
+Name: Rashmila De Mel
+
+Student ID: 36021489
+
+Unit: ICT171 Introduction to Server Environments and Architectures
+
+## Project Overview
+
+This project demonstrates the deployment of a cloud-based web server using Amazon Web Services (AWS) EC2. The server hosts a personal website that is accessible via a public IP address and will be connected to a DNS entry.
+
+## Server Information
+
+Public IP Address: 3.27.17.251
+
+Website Link: http://3.27.17.251
+
+DNS Entry: To be added
+
+## Technologies Used
+
+- Amazon AWS EC2
+- Ubuntu Linux
+- Apache2 Web Server
+- SSH
+- GitHub
+
+## Project Objectives
+
+- Deploy a cloud server using Infrastructure as a Service (IaaS)
+- Configure a Linux web server
+- Host a website online
+- Document the implementation process
+- Demonstrate server administration skills
+
+## Screenshots
+
+Screenshots will be added throughout the project.
+
+## Video Explainer
+
+Video link will be added here.
+
+## References
+
+AWS Documentation
+Apache Documentation
+Ubuntu Documentation
